@@ -1,5 +1,5 @@
 """Manuscript figure style for the revision figures: Lato, bold axis labels and legends, one color per dataset and
-the manuscript's CDI domain colors (shared with analysis/talk-figures/unr-2026/talk_style.py).
+the manuscript's CDI domain colors (shared with analysis/qwen-open-vocab/plot_style.py).
 
   import fig_style as FS; FS.apply()          # before plotting
   FS.DS_COLOR["bv"], FS.DOMAIN_COLOR["animals"], FS.label("vedb")
@@ -12,7 +12,7 @@ import matplotlib.axis
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
-FONTS = Path(__file__).resolve().parents[1] / "talk-figures" / "unr-2026" / "fonts"
+FONTS = Path(__file__).resolve().parent / "fonts"
 
 INK, MUTED, FAINT, BASELINE = "#222222", "#6a6a6a", "#d9d9d9", "#9e9e9e"
 

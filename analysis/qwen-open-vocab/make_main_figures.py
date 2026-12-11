@@ -140,7 +140,7 @@ def fig2_frequency(top=50, ds="bv"):
 
 
 FIG2B_CATS = ["tractor", "bus", "sheep", "turtle"]          # 2 vehicles, 2 animals: >= 98% depicted for children
-PICKS_DIR = M.HERE.parent / "talk-figures" / "unr-2026" / "figures" / "private" / "montages" / "picks"
+PICKS_DIR = M.HERE / "figures" / "private" / "montages" / "picks"
 
 
 def montage_tiles(cat, ds, n):

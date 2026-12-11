@@ -72,7 +72,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** None.
 - **Filters and constraints:** Picks from the crowd-valid crops (make_montage_candidates.py); nudity-screen flags never shown.
 - **Axes and baseline:** -
-- **Code:** `talk-figures/unr-2026/make_picked_montages.py`
+- **Code:** `qwen-open-vocab/make_picked_montages.py`
 
 ## Fig. 4
 
@@ -168,7 +168,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** Title: Spearman ρ (95% CI in the text, 2,000 category resamples).
 - **Filters and constraints:** Main set, > 0 in both. Labeled examples are hand-picked to span the range (child-heavy, similar, adult-heavy).
 - **Axes and baseline:** log-log axes; dashed diagonal = equal prevalence (the baseline).
-- **Code:** `fig_qwen_talk.py q04_scatter`
+- **Code:** `qwen_panels.py q04_scatter`
 
 `results/figure_data/fig2d_frequency_vedb.csv` (150 rows). Example row:
 
@@ -184,7 +184,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** Line = mean over units, whisker = ±1 SE across units.
 - **Filters and constraints:** Main set; right panel leaves out categories that are depictions by definition.
 - **Axes and baseline:** y from 0 (right: 0-100%).
-- **Code:** `fig_qwen_talk.py q05_formats`
+- **Code:** `qwen_panels.py q05_formats`
 
 `out/private/figure_data/fig3c_depictions_overall.csv` (744 rows, private). Example row:
 
@@ -222,7 +222,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** ±1 SE of the difference (same within-domain bootstrap); stars = BH q across domains x datasets.
 - **Filters and constraints:** Main set; domains with >= 3 categories.
 - **Axes and baseline:** Dashed line at 0 = no difference.
-- **Code:** `fig_qwen_talk.py q09b_bv_vs_each_by_domain`
+- **Code:** `qwen_panels.py q09b_bv_vs_each_by_domain`
 
 `results/figure_data/fig6b_cluster_by_domain.csv` (28 rows). Example row:
 
@@ -312,7 +312,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** ±1 SE of the pooled value from 10,000 bootstrap resamples of children (annotation/gold_set/validation_uncertainty.py). No error bar on single children.
 - **Filters and constraints:** 1,000 frames (800 random, 200 enriched for reading / TV / devices / drawing), frame inclusion weights; 'without body parts' drops body-part boxes.
 - **Axes and baseline:** x from 0.5 to 1.0 (not from 0: every value lies above .5); no baseline line.
-- **Code:** `talk-figures/unr-2026/fig_annotation_talk.py a01_scorecard`
+- **Code:** `qwen-open-vocab/annotation_panels.py a01_scorecard`
 
 `results/figure_data/fig1b_validation_pooled.csv` (11 rows). Example row:
 
@@ -334,7 +334,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** None (counts in the 'boxes' column).
 - **Filters and constraints:** Matched boxes only (unchanged or IoU-matched).
 - **Axes and baseline:** Color 0-1.
-- **Code:** `fig_annotation_talk.py a03_format_confusion`
+- **Code:** `annotation_panels.py a03_format_confusion`
 
 `results/figure_data/fig1c_format_validation.csv` (16 rows). Example row:
 
@@ -350,7 +350,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** None.
 - **Filters and constraints:** Main-set categories present in both datasets.
 - **Axes and baseline:** log-log axes.
-- **Code:** `fig_qwen_talk.py q03_rank_frequency`
+- **Code:** `qwen_panels.py q03_rank_frequency`
 
 `results/figure_data/fig2b_rank_frequency_bv_vedb.csv` (300 rows). Example row:
 
@@ -366,7 +366,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** Title: Spearman ρ with 95% CI from 2,000 bootstrap resamples of categories (controls_analysis.py sec_prev). No per-point error.
 - **Filters and constraints:** Main set; categories with > 0 in both. Labels: the five most over-represented on each side.
 - **Axes and baseline:** log-log axes.
-- **Code:** `fig_qwen_talk.py q16_frequency_imagenet`
+- **Code:** `qwen_panels.py q16_frequency_imagenet`
 
 `results/figure_data/fig2c_frequency_imagenet.csv` (150 rows). Example row:
 
@@ -420,7 +420,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** Line = domain median. No error bar on the plot; 95% CIs of the medians (10,000 category resamples) are in the text and results/main_set/similarity_by_domain.csv.
 - **Filters and constraints:** Main set. Domains ordered by median.
 - **Axes and baseline:** y = cosine (can be negative; no baseline line).
-- **Code:** `fig_qwen_talk.py q13_similarity (main_set.py)`
+- **Code:** `qwen_panels.py q13_similarity (main_set.py)`
 
 `results/figure_data/fig4a_similarity_to_things.csv` (150 rows). Example row:
 
@@ -436,7 +436,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** Mean ± 1 SE across units.
 - **Filters and constraints:** Truncation: main set, units with >= 20 boxes in the domain.
 - **Axes and baseline:** y from 0.
-- **Code:** `fig_qwen_talk.py q06_size`
+- **Code:** `qwen_panels.py q06_size`
 
 `out/private/figure_data/figS_size_truncation_size.csv` (744 rows, private). Example row:
 
@@ -458,7 +458,7 @@ real objects: 136). CDI-domain versions shown; THINGS-27 tables have the same co
 - **Error bars / uncertainty:** None.
 - **Filters and constraints:** Main set; top 30 by BabyView share.
 - **Axes and baseline:** y 0-105%.
-- **Code:** `fig_qwen_talk.py q14_depicted_categories`
+- **Code:** `qwen_panels.py q14_depicted_categories`
 
 `results/figure_data/figS_most_depicted_categories.csv` (30 rows). Example row:
 

@@ -2,7 +2,7 @@
 """SI figure (2026-11-30): BabyView RDM over every open-vocabulary category (Tier 1 list, 828 categories; all formats,
 pooled over children), not only the 150-category main set. Same measure as Fig. 4: cosine distance between z-scored
 DINOv3 category means (z-scored across the 828), shown as percentiles of the matrix's own distances. Categories
-ordered by THINGS-27 domain (data/category_domains_things27.csv via fig_qwen_talk.DDOM; people and other last), and
+ordered by THINGS-27 domain (data/category_domains_things27.csv via qwen_panels.DDOM; people and other last), and
 by average linkage within each domain. "other" is split for display only by Qwen's hierarchy domain (toys, household
 items, parts of buildings, outdoors and plants, body parts, misc.); the most frequent categories of each block are named
 at the right edge.

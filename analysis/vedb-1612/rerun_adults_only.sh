@@ -20,7 +20,7 @@
 #   resume: skip track A and the VEDB builds (first run, 2026-11-14), wait for the sample filter, continue from the core check
 set -u
 R=<repo>/analysis
-QOV=$R/qwen-open-vocab; CMP=$R/comparison-datasets; VD=$R/vedb-1612; TALK=$R/talk-figures/unr-2026
+QOV=$R/qwen-open-vocab; CMP=$R/comparison-datasets; VD=$R/vedb-1612; TALK=$R/qwen-open-vocab
 E=<home>/anaconda3/envs/vislearnlabpy/bin
 BASEPY=python                      # has pyarrow (development_within_child.py)
 PPTX=${PPTX:-/tmp/claude-1240/-home-<user>-babyview-projects-vss2026-object-detection/97646d8b-d29f-407e-a226-0ccda6bde0dd/scratchpad/pptxlib}
@@ -110,7 +110,7 @@ domain_chain() {   # CDI or THINGS-27 analyses after the builds; $1 = cdi | thin
   ( nbx crossdataset_analysis crossdataset_analysis_executed_renamed${T}.ipynb ${D}_tier1
     nbx bv_vedb_analysis bv_vedb_analysis_executed_renamed${T}.ipynb ${D}_tier1
     if [ $D = cdi ]; then
-      run ${D}_tier1 python -u controls_analysis.py --sections prev          # non-core prevalence (fig_qwen_talk)
+      run ${D}_tier1 python -u controls_analysis.py --sections prev          # non-core prevalence (qwen_panels)
       python build_cooccurrence_nb.py >> $LOGD/${D}_tier1.log 2>&1
       nbx cooccurrence_analysis cooccurrence_analysis_executed_renamed.ipynb ${D}_tier1
     fi ) &
@@ -174,7 +174,7 @@ track_c() {
   step "== C: figures"
   cd $TALK; unset QOV_DOMAINS QOV_CATS
   run c_talk python -u make_talk_montages.py
-  run c_talk python -u fig_qwen_talk.py
+  run c_talk python -u qwen_panels.py
   cd $QOV
   run c_fig python -u make_background_examples.py
   run c_fig python -u make_overview_examples_figure.py

@@ -74,7 +74,7 @@ subject-split (R1b) and room / activity (R1c) controls were dropped on 2026-11-1
 
 Datasets and domains never share a colour (OKLab ΔE ≥ 15 between every dataset and domain colour under normal vision, CDI
 and THINGS-27). Every figure save also runs `fig_style.text_overlaps`, which prints any pair of overlapping text labels.
-- Datasets (`fig_style.DS_COLOR`, same in `talk_style.py`; "slate" scheme chosen 2026-11-15): BabyView blue `#1F5CA8`,
+- Datasets (`fig_style.DS_COLOR`, same in `plot_style.py`; "slate" scheme chosen 2026-11-15): BabyView blue `#1F5CA8`,
   VEDB rust `#C2511F`; curated datasets in cool slate neutrals, THINGS `#29343F`, ImageNet `#4E5966`, LVIS `#75828F`.
   "Real objects only" keeps the dataset's colour and is marked by hatching or open markers.
 - Domains own the light, medium-chroma hues (`DOMAIN_COLOR`); "other" is sand `#D8C7A0`; THINGS-27 "tool" `#A4C639`,

@@ -22,7 +22,7 @@ import pandas as pd
 from PIL import Image, ImageDraw, ImageFont
 
 HERE = Path(__file__).resolve().parent
-TALK = HERE.parent / "talk-figures" / "unr-2026"
+TALK = HERE
 sys.path.insert(0, str(TALK))
 OUT = HERE / "out" / "private" / "fig4_exemplars"
 CATS = ["fish", "potato", "sock", "chair", "pillow", "cup", "spoon", "oven", "bus"]   # one per THINGS-27 domain, RDM order

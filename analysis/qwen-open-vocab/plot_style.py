@@ -1,12 +1,12 @@
-"""Shared look for the UNR talk figures: Lato (as in the deck), the manuscript's CDI domain
-colors, and one color per dataset used on every slide."""
+"""Shared figure style: Lato, the manuscript's CDI domain
+colors, and one color per dataset used in every figure."""
 from pathlib import Path
 
 import matplotlib.pyplot as plt
 from matplotlib import font_manager
 
 HERE = Path(__file__).resolve().parent
-ANALYSIS = HERE.parents[1]
+ANALYSIS = HERE.parent
 OUT = HERE / "figures"            # data figures (safe to commit)
 PRIVATE = HERE / "figures" / "private"  # anything holding BabyView frames (git-ignored)
 

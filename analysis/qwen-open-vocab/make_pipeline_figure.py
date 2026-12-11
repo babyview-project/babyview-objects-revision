@@ -26,7 +26,7 @@ import make_dataset_overview_figure as OV                     # noqa: E402  (Fig
 FIG_W, UNIT_H = 7.0, 3.3        # inches per x unit / per y unit (the figure grows downward with its content)
 DPI = 300
 PICKS = json.loads((OV.OUT / "picks.json").read_text())
-CROPS = M.HERE.parent / "talk-figures" / "unr-2026" / "figures" / "private" / "montages" / "picks"
+CROPS = M.HERE / "figures" / "private" / "montages" / "picks"
 CROP_SHOW = [("dog", "real"), ("cow", "picture"), ("rabbit", "toy"), ("teapot", "real")]   # crowd-valid BabyView crops
 FD = M.HERE / "results" / ("figure_data_things27" if M.FS.DOMAIN_ORDER[0] == "animal" else "figure_data")
 MASK = "--mask" in sys.argv     # gray out BabyView / VEDB pixels (layout check without showing family images)

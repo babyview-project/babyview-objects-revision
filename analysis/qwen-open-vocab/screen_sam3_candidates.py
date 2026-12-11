@@ -10,7 +10,7 @@ from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
 D = HERE / "out" / "private" / "sam3_example_candidates"
-sys.path.insert(0, str(HERE.parent / "talk-figures" / "unr-2026"))
+sys.path.insert(0, str(HERE))
 import screen_crowd_tiles as SC  # noqa: E402
 
 import pandas as pd  # noqa: E402

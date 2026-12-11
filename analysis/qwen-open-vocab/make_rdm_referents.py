@@ -27,7 +27,7 @@ from pathlib import Path
 
 os.environ.setdefault("QOV_LABELS", "renamed")
 HERE = Path(__file__).resolve().parent
-TALK = HERE.parent / "talk-figures" / "unr-2026"
+TALK = HERE
 sys.path.insert(0, str(TALK)); sys.path.insert(0, str(HERE))
 import matplotlib.pyplot as plt  # noqa: E402
 import numpy as np  # noqa: E402

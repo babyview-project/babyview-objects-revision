@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Every main-text figure of the revision, drawn like the UNR talk (talk-figures/unr-2026), DINOv3 only.
+"""Every main-text figure of the revision, in the shared figure style (plot_style.py), DINOv3 only.
 
-The talk's functions (fig_qwen_talk.py, fig_annotation_talk.py) are reused as they are; their output is redirected
+The talk's functions (qwen_panels.py, annotation_panels.py) are reused as they are; their output is redirected
 here and renamed to the manuscript's panel names. New here: formats by domain for all 35 children, the five-dataset
 percentile RDMs (with LVIS), real-only clustering with LVIS, and the individual-children panels for all 35 children.
 Fig. 5C (agreement matrix), 8B (within-child) and 8C (age) come from make_dinov3_manuscript_figures.py and the
@@ -20,11 +20,11 @@ from scipy.spatial.distance import pdist, squareform
 from scipy.stats import spearmanr
 
 HERE = Path(__file__).resolve().parent
-TALK = HERE.parent / "talk-figures" / "unr-2026"
+TALK = HERE
 sys.path.insert(0, str(TALK)); sys.path.insert(0, str(HERE))
-import talk_style as ts  # noqa: E402
-import fig_qwen_talk as Q  # noqa: E402
-import fig_annotation_talk as A  # noqa: E402
+import plot_style as ts  # noqa: E402
+import qwen_panels as Q  # noqa: E402
+import annotation_panels as A  # noqa: E402
 import fig_style as FS  # noqa: E402
 
 import variant as V  # noqa: E402  (QOV_DOMAINS=things27: THINGS-27 inputs, figures to *_things27 folders)
@@ -532,7 +532,7 @@ def resp_blur():
 
 MONT = TALK / "figures" / "private" / "montages"
 # talk montage -> manuscript panel. These show family homes (BabyView frames), so they are copied ONLY into the
-# git-ignored manuscript draft folder, never into figures/manuscript/. Made by talk-figures/unr-2026/make_talk_montages.py.
+# git-ignored manuscript draft folder, never into figures/manuscript/. Made by qwen-open-vocab/make_talk_montages.py.
 MONTAGES = {"pipeline_crop_embed_average": "fig1a_pipeline_example", "most_depicted": "fig3b_most_depicted",
             "var_format": "fig3d_animals_by_format", "grid_fish_dog": "fig3e_fish_dog_child_adult",   # main set (2026-11-22)
             "strategy_similar_dissimilar": "fig4b_similar_dissimilar_things",

@@ -29,8 +29,8 @@ python make_dinov3_manuscript_figures.py               # Fig. 8C, R1a, R1e, by-d
 python background_response_figures.py   # R1d, R1j (needs pyarrow)
 ```
 
-- **Shared figure code.** Many panels are drawn by the talk-figure functions in `analysis/talk-figures/unr-2026/`:
-  `fig_qwen_talk.py` (`Q.q*`), `fig_annotation_talk.py` (`A.a*`) and `make_talk_montages.py`.
+- **Shared figure code.** Many panels are drawn by the talk-figure functions in `analysis/qwen-open-vocab/`:
+  `qwen_panels.py` (`Q.q*`), `annotation_panels.py` (`A.a*`) and `make_talk_montages.py`.
   `make_manuscript_figures.py` renames them through `NAMES` and saves them with the manuscript style.
 - **Checks on every save.** Each save runs the label-overlap check (`OVERLAP` lines in the log). Each figure is written as
   PNG and PDF (the PDF keeps text editable).

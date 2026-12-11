@@ -1,10 +1,10 @@
-"""UNR talk (final deck): figures from the Qwen3.8-27B open-vocabulary pipeline, DINOv3 only, BabyView vs VEDB vs THINGS.
+"""Figure panels from the Qwen3.8-27B open-vocabulary pipeline, DINOv3 only, BabyView vs VEDB vs THINGS.
 
 Every number comes from analysis/qwen-open-vocab results on renamed labels; cross-dataset comparisons use the 183 core
 categories (164 for real objects only), as in the revision. Domain clustering is Δ/SD (between - within cosine
 distance divided by the SD of all pair distances).
 
-    python fig_qwen_talk.py            # -> figures/q*.png ; figures/private/q01_qwen_examples.png (BabyView frames)
+    python qwen_panels.py            # -> figures/q*.png ; figures/private/q01_qwen_examples.png (BabyView frames)
 """
 import sys
 
@@ -15,7 +15,7 @@ from PIL import Image
 from scipy.spatial.distance import pdist, squareform
 from scipy.stats import spearmanr
 
-import talk_style as ts
+import plot_style as ts
 
 Q = ts.ANALYSIS / "qwen-open-vocab"
 sys.path.insert(0, str(Q))
@@ -763,7 +763,7 @@ def q09e_ego_vs_curated_by_domain(model="dinov3"):
 
 if __name__ == "__main__":
     ts.setup()
-    if len(sys.argv) > 1:                           # e.g. python fig_qwen_talk.py q04_scatter q07_rdms
+    if len(sys.argv) > 1:                           # e.g. python qwen_panels.py q04_scatter q07_rdms
         for f in sys.argv[1:]:
             globals()[f]()
         sys.exit()

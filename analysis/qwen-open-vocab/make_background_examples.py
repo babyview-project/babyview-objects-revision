@@ -21,7 +21,7 @@ import pandas as pd
 from PIL import Image, ImageDraw
 
 HERE = Path(__file__).resolve().parent
-TALK = HERE.parent / "talk-figures" / "unr-2026"
+TALK = HERE
 sys.path.insert(0, str(TALK))
 import make_talk_montages as MT  # noqa: E402  (fonts, people filter, LVIS crop table)
 

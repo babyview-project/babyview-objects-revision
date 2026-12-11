@@ -14,7 +14,7 @@ HERE = Path(__file__).resolve().parent; P = HERE / "out" / "private"; ROOT = HER
 HI = ["FEMALE_GENITALIA_EXPOSED", "MALE_GENITALIA_EXPOSED", "BUTTOCKS_EXPOSED", "ANUS_EXPOSED", "FEMALE_BREAST_EXPOSED",
       "MALE_BREAST_EXPOSED"]
 COMPOSITES = ["analysis/qwen-open-vocab/out/private/montages_crossdataset", "analysis/qwen-open-vocab/out/private/depiction_montages",
-              "annotation/gold_set/out/private/interview_deck", "analysis/talk-figures/unr-2026/figures/private/montages",
+              "annotation/gold_set/out/private/interview_deck", "analysis/qwen-open-vocab/figures/private/montages",
               "analysis/qwen-open-vocab/out/private/rdm_referents"]
 import os, nudenet, onnxruntime as ort
 det = NudeDetector()

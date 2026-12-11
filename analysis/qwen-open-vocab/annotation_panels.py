@@ -1,7 +1,7 @@
-"""UNR talk: gold set v2 results. RAs (two) corrected the full-run Qwen pre-fill on BabyView frames: deleted wrong boxes,
+"""Gold set v2 result panels. RAs (two) corrected the full-run Qwen pre-fill on BabyView frames: deleted wrong boxes,
 fixed box / name / format, drew every missed object. Reads annotation/gold_set/out/private/ra_scores (score_ra_qwen_t1.py).
 
-    python fig_annotation_talk.py [a01_scorecard a02_category_pr a03_format_confusion a04_examples]
+    python annotation_panels.py [a01_scorecard a02_category_pr a03_format_confusion a04_examples]
       -> figures/a0*.png (aggregates only); figures/private/a04_corrections.png (BabyView frames, people-free)
 """
 import sys
@@ -12,7 +12,7 @@ import pandas as pd
 from matplotlib.patches import Rectangle
 from PIL import Image
 
-import talk_style as ts
+import plot_style as ts
 
 Q = ts.ANALYSIS / "qwen-open-vocab"
 sys.path.insert(0, str(Q))
