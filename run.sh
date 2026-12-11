@@ -14,12 +14,12 @@ if [ "${1:-all}" != numbers ]; then
   $PY structure_150.py
   step "2. data figures (all in analysis/manuscript-2026/revision_private/manuscript_revision/figures_things27/)"
   $PY make_main_figures.py                    # Fig 2 (exemplar tiles gray), Supplemental Figs A3, A4
-  $PY make_similarity_by_category.py          # Fig 4
-  $PY -c "import fig4_structure as f; f.main(); f.si_domain_bars()"   # Fig 5 A, C, D; Supplemental Fig A10A
-  $PY make_manuscript_figures.py validation long_tail clustering     # Supplemental Figs A1, A10B
+  $PY make_similarity_by_category.py          # Supplemental Fig A9
+  $PY -c "import fig4_structure as f; f.main(); f.si_domain_bars()"   # Fig 5 A, C, D; Supplemental Fig A11A
+  $PY make_manuscript_figures.py validation long_tail clustering     # Supplemental Figs A1, A11B
   $PY crowd_precision_figure.py               # Supplemental Fig A2
-  $PY make_revision_fig7_fig8.py              # Supplemental Figs A7, A11
-  $PY fig4_breadth.py                         # Supplemental Fig A12 (and its permutation tests)
+  $PY make_revision_fig7_fig8.py              # Supplemental Figs A7, A12
+  $PY fig4_breadth.py                         # Fig 4 (and its permutation tests)
   $PY si_rdm_all_categories.py                # Supplemental Fig A13
 fi
 step "3. every number the manuscript prints, checked against its result table"
